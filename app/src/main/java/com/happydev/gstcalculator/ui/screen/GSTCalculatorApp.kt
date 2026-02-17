@@ -5,5 +5,5 @@ import androidx.compose.runtime.Composable
 
 @Composable
 fun GSTCalculatorApp(innerPadding: PaddingValues) {
-    Home(innerPadding)
+    HomeScreen(innerPadding)
 }
